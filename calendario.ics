@@ -1,0 +1,417 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Estrelas de Figueiredo//Calendario 2026-27//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Estrelas de Figueiredo 2026/27
+X-WR-TIMEZONE:Europe/Lisbon
+BEGIN:VTIMEZONE
+TZID:Europe/Lisbon
+BEGIN:STANDARD
+DTSTART:19701025T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:WET
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T010000
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:WEST
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261206-jacares@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20261206T094500
+DTEND;TZID=Europe/Lisbon:20261206T114500
+SUMMARY:Estrelas de Figueiredo vs Jacarés FC
+LOCATION:Campo do Estrelas de Figueiredo\, Rua de Chãos\, 4720-414 Figueiredo\, Amares\, Portugal
+DESCRIPTION:Campeonato - Jogo em casa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Estrelas de Figueiredo vs Jacarés FC. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-besteiros@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20261213T094500
+DTEND;TZID=Europe/Lisbon:20261213T114500
+SUMMARY:AM Besteiros vs Estrelas de Figueiredo
+LOCATION:Campo das Cachadinhas\, N205-3 1619\, Caldelas\, Portugal
+DESCRIPTION:Campeonato - Jogo fora
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): AM Besteiros vs Estrelas de Figueiredo. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-caires@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20261220T094500
+DTEND;TZID=Europe/Lisbon:20261220T114500
+SUMMARY:Estrelas de Figueiredo vs ARC Caires
+LOCATION:Campo do Estrelas de Figueiredo\, Rua de Chãos\, 4720-414 Figueiredo\, Amares\, Portugal
+DESCRIPTION:Campeonato - Jogo em casa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Estrelas de Figueiredo vs ARC Caires. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-barros@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20261227T094500
+DTEND;TZID=Europe/Lisbon:20261227T114500
+SUMMARY:Barros FC vs Estrelas de Figueiredo
+LOCATION:Campo do Sobreiro\, R. António Meira Braga 3\, 4705-317 Ferreiros\, Braga\, Portugal
+DESCRIPTION:Campeonato - Jogo fora
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Barros FC vs Estrelas de Figueiredo. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-leoes@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270103T094500
+DTEND;TZID=Europe/Lisbon:20270103T114500
+SUMMARY:Estrelas de Figueiredo vs Leões S. Lucrécia
+LOCATION:Campo do Estrelas de Figueiredo\, Rua de Chãos\, 4720-414 Figueiredo\, Amares\, Portugal
+DESCRIPTION:Campeonato - Jogo em casa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Estrelas de Figueiredo vs Leões S. Lucrécia. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270110-imparaveis@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270110T094500
+DTEND;TZID=Europe/Lisbon:20270110T114500
+SUMMARY:Imparáveis FC vs Estrelas de Figueiredo
+LOCATION:Campo da Morreira\, Rua da Boavista 9\, Trandeiras\, Braga\, Portugal
+DESCRIPTION:Campeonato - Jogo fora
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Imparáveis FC vs Estrelas de Figueiredo. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270117-fiscal@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270117T094500
+DTEND;TZID=Europe/Lisbon:20270117T114500
+SUMMARY:Estrelas de Figueiredo vs ACRU Fiscal
+LOCATION:Campo do Estrelas de Figueiredo\, Rua de Chãos\, 4720-414 Figueiredo\, Amares\, Portugal
+DESCRIPTION:Campeonato - Jogo em casa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Estrelas de Figueiredo vs ACRU Fiscal. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-gualtar@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270124T094500
+DTEND;TZID=Europe/Lisbon:20270124T114500
+SUMMARY:Juv. Gualtar vs Estrelas de Figueiredo
+LOCATION:Campo MJ Póvoa\, R. da Esperança\, 4700 Palmeira\, Braga\, Portugal
+DESCRIPTION:Campeonato - Jogo fora
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Juv. Gualtar vs Estrelas de Figueiredo. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270207-amares@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270207T094500
+DTEND;TZID=Europe/Lisbon:20270207T114500
+SUMMARY:Estrelas de Figueiredo vs CD Amares
+LOCATION:Campo do Estrelas de Figueiredo\, Rua de Chãos\, 4720-414 Figueiredo\, Amares\, Portugal
+DESCRIPTION:Campeonato - Jogo em casa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Estrelas de Figueiredo vs CD Amares. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270214-malmequeres@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270214T094500
+DTEND;TZID=Europe/Lisbon:20270214T114500
+SUMMARY:Malmequeres vs Estrelas de Figueiredo
+LOCATION:Urbanização Garapoa\, Celeirós\, Braga\, Portugal
+DESCRIPTION:Campeonato - Jogo fora
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Malmequeres vs Estrelas de Figueiredo. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270221-ferreiros@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270221T094500
+DTEND;TZID=Europe/Lisbon:20270221T114500
+SUMMARY:Estrelas de Figueiredo vs Estrelas de Ferreiros
+LOCATION:Campo do Estrelas de Figueiredo\, Rua de Chãos\, 4720-414 Figueiredo\, Amares\, Portugal
+DESCRIPTION:Campeonato - Jogo em casa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Estrelas de Figueiredo vs Estrelas de Ferreiros. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270228-garapoa@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270228T094500
+DTEND;TZID=Europe/Lisbon:20270228T114500
+SUMMARY:UF Garapôa vs Estrelas de Figueiredo
+LOCATION:R. da Praceta do Campo de Futebol\, 4705-035 Aveleda\, Braga\, Portugal
+DESCRIPTION:Campeonato - Jogo fora
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): UF Garapôa vs Estrelas de Figueiredo. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270314-barreiro@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270314T094500
+DTEND;TZID=Europe/Lisbon:20270314T114500
+SUMMARY:EU Barreiro vs Estrelas de Figueiredo
+LOCATION:Caminho da Veiga\, Navarra\, Braga\, Portugal
+DESCRIPTION:Campeonato - Jogo fora
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): EU Barreiro vs Estrelas de Figueiredo. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270321-penela@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270321T094500
+DTEND;TZID=Europe/Lisbon:20270321T114500
+SUMMARY:Estrelas de Figueiredo vs GD Penela
+LOCATION:Campo do Estrelas de Figueiredo\, Rua de Chãos\, 4720-414 Figueiredo\, Amares\, Portugal
+DESCRIPTION:Campeonato - Jogo em casa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Estrelas de Figueiredo vs GD Penela. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270404-rodovia@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270404T094500
+DTEND;TZID=Europe/Lisbon:20270404T114500
+SUMMARY:União Rodovia vs Estrelas de Figueiredo
+LOCATION:R. da Boavista 9\, Trandeiras\, Braga\, Portugal
+DESCRIPTION:Campeonato - Jogo fora
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): União Rodovia vs Estrelas de Figueiredo. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270418-jacares@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270418T094500
+DTEND;TZID=Europe/Lisbon:20270418T114500
+SUMMARY:Jacarés FC vs Estrelas de Figueiredo
+LOCATION:Clube Desportivo de Celeirós\, Celeirós\, Braga\, Portugal
+DESCRIPTION:Campeonato - Jogo fora
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Jacarés FC vs Estrelas de Figueiredo. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270425-besteiros@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270425T094500
+DTEND;TZID=Europe/Lisbon:20270425T114500
+SUMMARY:Estrelas de Figueiredo vs AM Besteiros
+LOCATION:Campo do Estrelas de Figueiredo\, Rua de Chãos\, 4720-414 Figueiredo\, Amares\, Portugal
+DESCRIPTION:Campeonato - Jogo em casa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Estrelas de Figueiredo vs AM Besteiros. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-caires@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270502T094500
+DTEND;TZID=Europe/Lisbon:20270502T114500
+SUMMARY:ARC Caires vs Estrelas de Figueiredo
+LOCATION:R. do Parque Desportivo\, 4720-223 Veiga de Pena\, Portugal
+DESCRIPTION:Campeonato - Jogo fora
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): ARC Caires vs Estrelas de Figueiredo. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-barros@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270509T094500
+DTEND;TZID=Europe/Lisbon:20270509T114500
+SUMMARY:Estrelas de Figueiredo vs Barros FC
+LOCATION:Campo do Estrelas de Figueiredo\, Rua de Chãos\, 4720-414 Figueiredo\, Amares\, Portugal
+DESCRIPTION:Campeonato - Jogo em casa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Estrelas de Figueiredo vs Barros FC. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-leoes@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270516T094500
+DTEND;TZID=Europe/Lisbon:20270516T114500
+SUMMARY:Leões S. Lucrécia vs Estrelas de Figueiredo
+LOCATION:Caminho da Veiga\, Navarra\, Braga\, Portugal
+DESCRIPTION:Campeonato - Jogo fora
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Leões S. Lucrécia vs Estrelas de Figueiredo. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270523-imparaveis@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270523T094500
+DTEND;TZID=Europe/Lisbon:20270523T114500
+SUMMARY:Estrelas de Figueiredo vs Imparáveis FC
+LOCATION:Campo do Estrelas de Figueiredo\, Rua de Chãos\, 4720-414 Figueiredo\, Amares\, Portugal
+DESCRIPTION:Campeonato - Jogo em casa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Estrelas de Figueiredo vs Imparáveis FC. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270530-fiscal@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270530T094500
+DTEND;TZID=Europe/Lisbon:20270530T114500
+SUMMARY:ACRU Fiscal vs Estrelas de Figueiredo
+LOCATION:R. da Associação\, 4720 Fiscal\, Portugal
+DESCRIPTION:Campeonato - Jogo fora
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): ACRU Fiscal vs Estrelas de Figueiredo. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270606-gualtar@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;TZID=Europe/Lisbon:20270606T094500
+DTEND;TZID=Europe/Lisbon:20270606T114500
+SUMMARY:Estrelas de Figueiredo vs Juv. Gualtar
+LOCATION:Campo do Estrelas de Figueiredo\, Rua de Chãos\, 4720-414 Figueiredo\, Amares\, Portugal
+DESCRIPTION:Campeonato - Jogo em casa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Daqui a 2 horas (9:45): Estrelas de Figueiredo vs Juv. Gualtar. Bora Estrelas! ⭐
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-taca@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Folga - sem jogo (Taça)
+DESCRIPTION:Eliminados da Taça
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje é folga, sem jogo! Descansa, Estrela. ⭐
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270307-folga@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Folga - sem jogo
+DESCRIPTION:Folga no campeonato
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje é folga, sem jogo! Descansa, Estrela. ⭐
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270411-folga@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Folga - sem jogo
+DESCRIPTION:Folga no campeonato
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje é folga, sem jogo! Descansa, Estrela. ⭐
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270527-taca@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Folga - sem jogo (Taça)
+DESCRIPTION:Eliminados da Taça
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje é folga, sem jogo! Descansa, Estrela. ⭐
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270612-taca@estrelasdefigueiredo
+DTSTAMP:20261211T210000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Folga - sem jogo (Taça)
+DESCRIPTION:Eliminados da Taça
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoje é folga, sem jogo! Descansa, Estrela. ⭐
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

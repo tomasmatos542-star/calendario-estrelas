@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendário Estrelas de Figueiredo 2026/27</title>
+<style>
+  :root { --amarelo:#f2b705; --preto:#111; --cinza:#1d1d1d; --texto:#f5f5f5; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: var(--preto); color: var(--texto);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { width: 100%; max-width: 480px; padding: 32px 16px; text-align: center; }
+  .estrela { font-size: 48px; line-height: 1; color: var(--amarelo); }
+  h1 { margin: 12px 0 4px; font-size: 28px; letter-spacing: .5px; text-transform: uppercase; }
+  h2 { margin: 0 0 20px; font-size: 18px; color: var(--amarelo); font-weight: 600; }
+  p { line-height: 1.5; color: #d6d6d6; }
+  .botoes { display: grid; gap: 12px; margin: 24px 0; }
+  a.botao {
+    display: block; padding: 16px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 16px;
+    background: var(--amarelo); color: var(--preto);
+  }
+  a.botao.secundario { background: var(--cinza); color: var(--amarelo); border: 1px solid var(--amarelo); }
+  small { color: #9a9a9a; display: block; margin-top: 8px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<main>
+  <div class="estrela">★</div>
+  <h1>Estrelas de Figueiredo</h1>
+  <h2>Calendário de jogos 2026/27</h2>
+  <p>Todos os jogos da época no teu telemóvel, com data, hora (9:45) e campo. Os dias de folga também estão lá.</p>
+
+  <div class="botoes">
+    <a id="apple" class="botao" href="calendario.ics">Adicionar ao iPhone / Apple Calendar</a>
+    <a id="google" class="botao secundario" href="calendario.ics">Adicionar ao Google Calendar</a>
+    <a id="ics" class="botao secundario" href="calendario.ics" download>Descarregar ficheiro .ics</a>
+  </div>
+
+  <small>Se o clube mudar um horário ou um campo, o calendário atualiza sozinho, sem teres de fazer nada.<br>
+  Subscreve só uma vez, para não ficares com jogos repetidos.</small>
+</main>
+<script>
+  // Constrói os links de subscrição a partir do endereço onde a página estiver alojada.
+  (function () {
+    try {
+      var base = location.href.split('#')[0].split('?')[0].replace(/[^/]*$/, '');
+      var https = base + 'calendario.ics';
+      var webcal = https.replace(/^https?:/, 'webcal:');
+      if (/^https?:/.test(location.protocol)) {
+        document.getElementById('apple').href = webcal;
+        document.getElementById('google').href =
+          'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent(webcal);
+      }
+    } catch (e) { /* mantém o link normal para o ficheiro */ }
+  })();
+</script>
+</body>
+</html>
